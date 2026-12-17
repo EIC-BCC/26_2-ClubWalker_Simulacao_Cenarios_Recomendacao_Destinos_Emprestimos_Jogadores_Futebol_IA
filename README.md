@@ -1,0 +1,2 @@
+# 26_2-ClubWalker-Simulacao-Cenarios-Recomendacao-Destinos-Emprestimos-Jogadores-Futebol-IA
+ClubWalker: sistema de recomendação baseado em Aprendizado de Máquina (XGBoost + SMOTE) para otimizar destinos de empréstimos no futebol. Integra dados reais do Transfermarkt (2003–2025) e contexto do elenco/liga receptor para simulação contrafactual Top-15 com validação temporal Walk-Forward e análise de Data/Concept Drift.
